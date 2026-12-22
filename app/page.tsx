@@ -260,6 +260,59 @@ export default function HomePage() {
         </div>
       </section>
 
+      <section className="section">
+        <div className="page-container">
+          <div className="mx-auto max-w-3xl">
+            <p className="text-sm uppercase tracking-[0.3em] text-muted-foreground">
+              In the master plan
+            </p>
+            <h2 className="section-title mt-4 font-serif text-foreground">
+              Lakeview Village <span className="italic">condos and townhomes</span>
+            </h2>
+            <div className="mt-8 space-y-5 leading-relaxed text-muted-foreground">
+              <p>
+                Lakeview Village is a {AURA.communityAcres}-acre waterfront community on the
+                former Lakeview Generating Station site, planned for 5,000 to 7,000 homes at
+                build-out. Those homes are not one product. The master plan mixes condominium
+                buildings with townhomes, and the two sell differently: a condo unit is priced
+                on its floor area and shares amenity space with the building, while a townhome
+                has its own front door at street level.
+              </p>
+              <p>
+                {AURA.seoProductName} is the Caivan collection inside the community: 2-storey
+                stacked townhomes of {AURA.beds} bedrooms, from 811 to 1,183 sq ft, priced from
+                the {AURA.priceFromShort} with occupancy in {AURA.occupancy} and{" "}
+                {AURA.phase1Units} units in Phase 1. The{" "}
+                <Link href={AURA.canonicalPath} className="link-underline text-foreground">
+                  Aura Lakeview Village townhomes
+                </Link>{" "}
+                page holds current pricing, the four plans (Birch, Cedar, Maple, Oak) and the
+                register form.
+              </p>
+              <p>
+                Condominium buildings at Lakeview Village come from other builders. The{" "}
+                <Link href="/discovery-centre" className="link-underline text-foreground">
+                  Lakeview Village Discovery Centre
+                </Link>{" "}
+                at 985 Jim Tovey Boulevard lists Caivan, Greenpark (Aquanova), Tridel
+                (Harbourwalk), DECO and Opus Homes, so one visit covers the collections on sale,
+                suite sizes and deposit structures. Sales staff there can confirm which buildings
+                still have units; this site covers the Caivan townhome piece only.
+              </p>
+              <p>
+                Whichever route you take, compare total monthly cost rather than the sticker
+                price. Condominium apartments carry maintenance fees for shared amenities, and
+                Aura&apos;s stacked townhomes are condominium townhomes too, with common elements
+                and underground parking covered by a fee. A Discovery Centre visit is where you
+                get the current fee schedule and deposit structure for each collection. On
+                transit, the community is about 4 to 5 minutes by car from Long Branch GO, with
+                Lakeshore West trains reaching Union Station in roughly 20 to 25 minutes.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
       <section className="section bg-muted/30">
         <div className="page-container">
           <p className="text-sm uppercase tracking-[0.3em] text-muted-foreground text-center">

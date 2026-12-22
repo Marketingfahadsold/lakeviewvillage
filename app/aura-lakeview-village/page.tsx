@@ -12,7 +12,7 @@ import { SITE_URL } from "@/lib/site-config"
 import { ArrowRight, Check } from "lucide-react"
 
 export const metadata: Metadata = {
-  title: SEO.seoTitleAura,
+  title: { absolute: SEO.seoTitleAura },
   description: SEO.seoDescriptionAura,
   keywords: [
     "Aura Lakeview Village Townhomes",

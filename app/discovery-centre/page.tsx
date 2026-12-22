@@ -11,14 +11,14 @@ import { IMAGES } from "@/lib/images"
 import { MapPin, Clock, Building2, ArrowRight } from "lucide-react"
 
 export const metadata: Metadata = {
-  title: `Discovery Centre | ${AURA.seoProductName} & Lakeview Village`,
-  description: `Visit the Lakeview Village Discovery Centre at ${AURA.discoveryCentre.street}, Mississauga. Learn about ${AURA.seoProductName} by ${AURA.builder}. ${AURA.discoveryCentre.hours}.`,
+  title: { absolute: "Lakeview Village Discovery Centre | 985 Jim Tovey Blvd" },
+  description: "Lakeview Village Discovery Centre, 985 Jim Tovey Blvd, Mississauga: Aura townhomes by Caivan, 2-3 bed, from the High $500s. Mon-Thu 12-7, Sat-Sun 12-5.",
   keywords: ["Aura Lakeview Village Townhomes", "Lakeview Village Discovery Centre", "Lakeview Village sales centre", "Jim Tovey Boulevard Mississauga", "Lakeview Village visit", "Mississauga waterfront sales"],
   alternates: {
     canonical: `${SITE_URL}/discovery-centre`,
   },
   openGraph: {
-    title: "Discovery Centre | Lakeview Village Mississauga",
+    title: "Lakeview Village Discovery Centre | 985 Jim Tovey Blvd",
     description: "Visit the Lakeview Village Discovery Centre to explore townhomes and meet the builders.",
     images: [IMAGES.hero],
   },

@@ -16,7 +16,7 @@ import { SITE_URL } from "@/lib/site-config"
 import { ArrowRight, Check } from "lucide-react"
 
 export const metadata: Metadata = {
-  title: SEO.seoTitleBuyingGuide,
+  title: { absolute: SEO.seoTitleBuyingGuide },
   description: SEO.seoDescriptionBuyingGuide,
   alternates: { canonical: auraUrl(AURA.buyingGuidePath) },
   openGraph: {

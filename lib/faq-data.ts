@@ -36,6 +36,10 @@ export const auraFaqCategories: FaqCategory[] = [
         answer: `Aura offers ${AURA.productType} with ${AURA.parking.toLowerCase()}, ${AURA.beds} bedrooms, and approximately ${AURA.sqftDetail}. Phase 1 includes roughly ${AURA.phase1Units} units in a contemporary architectural style.`,
       },
       {
+        question: 'What is a stacked townhouse at Lakeview Village?',
+        answer: `A stacked townhouse is a two-storey home stacked above or below a neighbouring unit, with its own front door and no shared hallway. ${AURA.seoProductName} by ${AURA.builderShort} offers ${AURA.beds} bedroom stacked townhomes from 811 to 1,183 sq ft, with ${AURA.parking.toLowerCase()}, from the ${AURA.priceFromShort}, occupancy ${AURA.occupancy}.`,
+      },
+      {
         question: 'Is Aura Lakeview Village the same as Aura Towns?',
         answer: `Yes—Aura Lakeview Village (often called "Aura by Caivan" or "Aura Towns") refers to the same Caivan townhome collection within Lakeview Village. Marketing names may vary by release phase.`,
       },
@@ -159,7 +163,7 @@ export const auraFaqCategories: FaqCategory[] = [
     faqs: [
       {
         question: 'Where is the Lakeview Village Discovery Centre?',
-        answer: `${AURA.discoveryCentre.street}, ${AURA.discoveryCentre.city}, ${AURA.discoveryCentre.region} ${AURA.discoveryCentre.postalCode}. Hours: ${AURA.discoveryCentre.hours}.`,
+        answer: `The Lakeview Village Discovery Centre is at ${AURA.discoveryCentre.street}, ${AURA.discoveryCentre.city}, ${AURA.discoveryCentre.region} ${AURA.discoveryCentre.postalCode}, in the Lakeview Village community on the Lake Ontario waterfront. It is open Mon-Thu 12-7pm and Sat-Sun 12-5pm, closed Friday. Visitors can see ${AURA.seoProductName} by ${AURA.builderShort}, review floor plans, and register for VIP pricing.`,
       },
       {
         question: 'How do I register for Aura Lakeview Village?',

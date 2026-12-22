@@ -383,6 +383,61 @@ export default function AboutPage() {
         </div>
       </section>
 
+      {/* Related Pages */}
+      <section className="py-16 md:py-24">
+        <div className="page-container">
+          <div className="mx-auto max-w-3xl">
+            <h2 className="font-serif text-3xl font-semibold text-foreground md:text-4xl">
+              <span className="text-balance">Plan Your Visit and Your Purchase</span>
+            </h2>
+            <ul className="mt-8 divide-y divide-border border-y border-border">
+              <li className="py-5">
+                <Link
+                  href="/discovery-centre"
+                  className="link-underline font-medium text-foreground"
+                >
+                  Lakeview Village Discovery Centre
+                </Link>
+                <p className="mt-1 text-sm text-muted-foreground">
+                  985 Jim Tovey Boulevard: address, opening hours and the builders on display.
+                </p>
+              </li>
+              <li className="py-5">
+                <Link
+                  href={AURA.buyingGuidePath}
+                  className="link-underline font-medium text-foreground"
+                >
+                  Caivan Lakeview Village buying guide
+                </Link>
+                <p className="mt-1 text-sm text-muted-foreground">
+                  How buying works at Aura: pricing, the purchase process and registration steps.
+                </p>
+              </li>
+              <li className="py-5">
+                <Link
+                  href={AURA.canonicalPath}
+                  className="link-underline font-medium text-foreground"
+                >
+                  Aura Lakeview Village townhomes
+                </Link>
+                <p className="mt-1 text-sm text-muted-foreground">
+                  The Caivan collection: plans, pricing, occupancy and the register form.
+                </p>
+              </li>
+              <li className="py-5">
+                <Link href="/faq" className="link-underline font-medium text-foreground">
+                  stacked townhouse in Lakeview Village
+                </Link>
+                <p className="mt-1 text-sm text-muted-foreground">
+                  What a stacked townhome is, how it differs from a condo, and the other questions
+                  buyers ask.
+                </p>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
       {/* Registration Section */}
       <section className="py-16 md:py-24">
         <div className="page-container">
